@@ -1,8 +1,8 @@
 # Renewing My Lease
 
-![make.fun](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)
-![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/exc-ana/dogs-yelp-review-20261212/rank.svg)
-![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/exc-ana/dogs-yelp-review-20261212/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/competitions/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/exc-ana/dogs-yelp-review-20261212/rank.svg)](https://make.fun/competitions/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+[![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/exc-ana/dogs-yelp-review-20261212/reward.svg)](https://make.fun/competitions/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
 Entry for the make.fun bounty **Your Dog's One-Line Yelp Review of Living With You**.
 
